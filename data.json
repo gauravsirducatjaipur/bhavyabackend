@@ -1,0 +1,452 @@
+[
+  {
+    "id": 1,
+    "title": "Fjallraven - Foldsack No. 1 Backpack, Fits 15 Laptops",
+    "description": "Your perfect pack for everyday use and walks in the forest. Stash your laptop (up to 15 inches) in the padded sleeve.",
+    "category": "men's clothing",
+    "price": 109.95,
+    "rating": 3.9,
+    "image": "https://fakestoreapi.com/img/81fPKd-2AYL._AC_SL1500_t.png"
+  },
+  {
+    "id": 2,
+    "title": "Mens Casual Premium Slim Fit T-Shirts",
+    "description": "Slim-fitting style, contrast raglan long sleeve, three-button henley placket, light weight and soft fabric for comfortable wearing.",
+    "category": "men's clothing",
+    "price": 22.3,
+    "rating": 4.1,
+    "image": "https://fakestoreapi.com/img/71-3HjGNDUL._AC_SY879._SX._UX._SY._UY_t.png"
+  },
+  {
+    "id": 3,
+    "title": "Mens Cotton Jacket",
+    "description": "Great outerwear jacket for Spring, Autumn and Winter. Suitable for working, hiking, camping, climbing and traveling.",
+    "category": "men's clothing",
+    "price": 55.99,
+    "rating": 4.7,
+    "image": "https://fakestoreapi.com/img/71li-ujtlUL._AC_UX679_t.png"
+  },
+  {
+    "id": 4,
+    "title": "Mens Casual Slim Fit",
+    "description": "The color could be slightly different on screen and in practice. Please review detailed size information before ordering.",
+    "category": "men's clothing",
+    "price": 15.99,
+    "rating": 2.1,
+    "image": "https://fakestoreapi.com/img/71YXzeOuslL._AC_UY879_t.png"
+  },
+  {
+    "id": 5,
+    "title": "John Hardy Women's Legends Naga Gold & Silver Dragon Station Chain Bracelet",
+    "description": "From our Legends Collection, the Naga was inspired by the mythical water dragon that protects the ocean's pearl.",
+    "category": "jewelery",
+    "price": 695,
+    "rating": 4.6,
+    "image": "https://fakestoreapi.com/img/71pWzhdJNwL._AC_UL640_QL65_ML3_t.png"
+  },
+  {
+    "id": 6,
+    "title": "Solid Gold Petite Micropave",
+    "description": "Satisfaction Guaranteed. Return or exchange any order within 30 days. Designed and sold by Hafeez Center in the United States.",
+    "category": "jewelery",
+    "price": 168,
+    "rating": 3.9,
+    "image": "https://fakestoreapi.com/img/61sbMiUnoGL._AC_UL640_QL65_ML3_t.png"
+  },
+  {
+    "id": 7,
+    "title": "White Gold Plated Princess",
+    "description": "Classic Created Wedding Engagement Solitaire Diamond Promise Ring for Her. Perfect for Engagement, Wedding and Anniversary.",
+    "category": "jewelery",
+    "price": 9.99,
+    "rating": 3,
+    "image": "https://fakestoreapi.com/img/71YAIFU48IL._AC_UL640_QL65_ML3_t.png"
+  },
+  {
+    "id": 8,
+    "title": "Pierced Owl Rose Gold Plated Stainless Steel Double",
+    "description": "Rose Gold Plated Double Flared Tunnel Plug Earrings. Made of 316L Stainless Steel.",
+    "category": "jewelery",
+    "price": 10.99,
+    "rating": 1.9,
+    "image": "https://fakestoreapi.com/img/51UDEzMJVpL._AC_UL640_QL65_ML3_t.png"
+  },
+  {
+    "id": 9,
+    "title": "WD 2TB Elements Portable External Hard Drive - USB 3.0",
+    "description": "USB 3.0 and USB 2.0 Compatibility. Fast data transfers and high capacity storage.",
+    "category": "electronics",
+    "price": 64,
+    "rating": 3.3,
+    "image": "https://fakestoreapi.com/img/61IBBVJvSDL._AC_SY879_t.png"
+  },
+  {
+    "id": 10,
+    "title": "SanDisk SSD PLUS 1TB Internal SSD - SATA III 6 Gb/s",
+    "description": "Easy upgrade for faster boot up, shutdown, application load and response. Read/write speeds up to 535MB/s and 450MB/s.",
+    "category": "electronics",
+    "price": 109,
+    "rating": 2.9,
+    "image": "https://fakestoreapi.com/img/61U7T1koQqL._AC_SX679_t.png"
+  },
+  {
+    "id": 11,
+    "title": "Silicon Power 256GB SSD 3D NAND A55 SLC Cache Performance Boost SATA III 2.5",
+    "description": "3D NAND flash delivers high transfer speeds and improved system performance. Supports TRIM, RAID and ECC.",
+    "category": "electronics",
+    "price": 109,
+    "rating": 4.8,
+    "image": "https://fakestoreapi.com/img/71kWymZ+c+L._AC_SX679_t.png"
+  },
+  {
+    "id": 12,
+    "title": "WD 4TB Gaming Drive Works with Playstation 4 Portable External Hard Drive",
+    "description": "Expand your PS4 gaming experience. Play anywhere with easy setup, sleek design and high capacity.",
+    "category": "electronics",
+    "price": 114,
+    "rating": 4.8,
+    "image": "https://fakestoreapi.com/img/61mtL65D4cL._AC_SX679_t.png"
+  },
+  {
+    "id": 13,
+    "title": "Acer SB220Q bi 21.5 inches Full HD IPS Ultra-Thin",
+    "description": "21.5 inches Full HD widescreen IPS display with Radeon FreeSync technology, ultra-thin design and 75Hz refresh rate.",
+    "category": "electronics",
+    "price": 599,
+    "rating": 2.9,
+    "image": "https://fakestoreapi.com/img/81QpkIctqPL._AC_SX679_t.png"
+  },
+  {
+    "id": 14,
+    "title": "Samsung 49-Inch CHG90 144Hz Curved Gaming Monitor",
+    "description": "Super ultrawide curved gaming monitor with QLED technology, HDR support, 144Hz refresh rate and 1ms response time.",
+    "category": "electronics",
+    "price": 999.99,
+    "rating": 2.2,
+    "image": "https://fakestoreapi.com/img/81Zt42ioCgL._AC_SX679_t.png"
+  },
+  {
+    "id": 15,
+    "title": "BIYLACLESEN Women's 3-in-1 Snowboard Jacket Winter Coats",
+    "description": "100% Polyester jacket with detachable warm fleece liner, adjustable hood and zippered pockets.",
+    "category": "women's clothing",
+    "price": 56.99,
+    "rating": 2.6,
+    "image": "https://fakestoreapi.com/img/51Y5NI-I5jL._AC_UX679_t.png"
+  },
+  {
+    "id": 16,
+    "title": "Lock and Love Women's Removable Hooded Faux Leather Moto Biker Jacket",
+    "description": "Faux leather jacket with polyester lining, front pockets, hooded denim style and detailed stitching.",
+    "category": "women's clothing",
+    "price": 29.95,
+    "rating": 2.9,
+    "image": "https://fakestoreapi.com/img/81XH0e8fefL._AC_UY879_t.png"
+  },
+  {
+    "id": 17,
+    "title": "Rain Jacket Women Windbreaker Striped Climbing Raincoats",
+    "description": "Lightweight raincoat with hood, adjustable drawstring waist, button and zipper front closure and side pockets.",
+    "category": "women's clothing",
+    "price": 39.99,
+    "rating": 3.8,
+    "image": "https://fakestoreapi.com/img/71HblAHs5xL._AC_UY879_-2t.png"
+  },
+  {
+    "id": 18,
+    "title": "MBJ Women's Solid Short Sleeve Boat Neck V",
+    "description": "95% Rayon and 5% Spandex. Lightweight fabric with great stretch for comfort and double stitching.",
+    "category": "women's clothing",
+    "price": 9.85,
+    "rating": 4.7,
+    "image": "https://fakestoreapi.com/img/71z3kpMAYsL._AC_UY879_t.png"
+  },
+  {
+    "id": 19,
+    "title": "Opna Women's Short Sleeve Moisture",
+    "description": "100% Polyester lightweight and breathable fabric with moisture-wicking properties and comfortable V-neck collar.",
+    "category": "women's clothing",
+    "price": 7.95,
+    "rating": 4.5,
+    "image": "https://fakestoreapi.com/img/51eg55uWmdL._AC_UX679_t.png"
+  },
+  {
+    "id": 20,
+    "title": "DANVOUY Womens T Shirt Casual Cotton Short",
+    "description": "95% Cotton and 5% Spandex. Casual short sleeve V-neck T-shirt with soft and stretchable fabric.",
+    "category": "women's clothing",
+    "price": 12.99,
+    "rating": 3.6,
+    "image": "https://fakestoreapi.com/img/61pHAEJ4NML._AC_UX679_t.png"
+  },
+  {
+    "id": 21,
+    "title": "Essence Mascara Lash Princess",
+    "description": "Popular mascara known for its volumizing and lengthening effects. Long-lasting and cruelty-free formula.",
+    "category": "beauty",
+    "price": 9.99,
+    "rating": 2.56,
+    "image": "https://cdn.dummyjson.com/product-images/beauty/essence-mascara-lash-princess/thumbnail.webp"
+  },
+  {
+    "id": 22,
+    "title": "Eyeshadow Palette with Mirror",
+    "description": "Versatile eyeshadow palette with a range of shades and a built-in mirror for convenient makeup application.",
+    "category": "beauty",
+    "price": 19.99,
+    "rating": 2.86,
+    "image": "https://cdn.dummyjson.com/product-images/beauty/eyeshadow-palette-with-mirror/thumbnail.webp"
+  },
+  {
+    "id": 23,
+    "title": "Powder Canister",
+    "description": "Finely milled setting powder designed to set makeup and control shine with a smooth matte finish.",
+    "category": "beauty",
+    "price": 14.99,
+    "rating": 4.64,
+    "image": "https://cdn.dummyjson.com/product-images/beauty/powder-canister/thumbnail.webp"
+  },
+  {
+    "id": 24,
+    "title": "Red Lipstick",
+    "description": "Classic red lipstick with a creamy and pigmented formula for a vibrant and long-lasting finish.",
+    "category": "beauty",
+    "price": 12.99,
+    "rating": 4.36,
+    "image": "https://cdn.dummyjson.com/product-images/beauty/red-lipstick/thumbnail.webp"
+  },
+  {
+    "id": 25,
+    "title": "Red Nail Polish",
+    "description": "Rich and glossy red nail polish with a quick-drying formula for a salon-quality finish.",
+    "category": "beauty",
+    "price": 8.99,
+    "rating": 4.32,
+    "image": "https://cdn.dummyjson.com/product-images/beauty/red-nail-polish/thumbnail.webp"
+  },
+  {
+    "id": 26,
+    "title": "Calvin Klein CK One",
+    "description": "Classic unisex fragrance by Calvin Klein with a fresh and clean scent suitable for everyday wear.",
+    "category": "fragrances",
+    "price": 49.99,
+    "rating": 4.37,
+    "image": "https://cdn.dummyjson.com/product-images/fragrances/calvin-klein-ck-one/thumbnail.webp"
+  },
+  {
+    "id": 27,
+    "title": "Chanel Coco Noir Eau De",
+    "description": "Elegant and mysterious fragrance featuring notes of grapefruit, rose and sandalwood.",
+    "category": "fragrances",
+    "price": 129.99,
+    "rating": 4.26,
+    "image": "https://cdn.dummyjson.com/product-images/fragrances/chanel-coco-noir-eau-de/thumbnail.webp"
+  },
+  {
+    "id": 28,
+    "title": "Dior J'adore",
+    "description": "Luxurious floral fragrance with a blend of ylang-ylang, rose and jasmine.",
+    "category": "fragrances",
+    "price": 89.99,
+    "rating": 3.8,
+    "image": "https://cdn.dummyjson.com/product-images/fragrances/dior-j'adore/thumbnail.webp"
+  },
+  {
+    "id": 29,
+    "title": "Dolce Shine Eau de",
+    "description": "Vibrant fruity fragrance featuring notes of mango, jasmine and blonde woods.",
+    "category": "fragrances",
+    "price": 69.99,
+    "rating": 3.96,
+    "image": "https://cdn.dummyjson.com/product-images/fragrances/dolce-shine-eau-de/thumbnail.webp"
+  },
+  {
+    "id": 30,
+    "title": "Gucci Bloom Eau de",
+    "description": "Floral fragrance with notes of tuberose, jasmine and Rangoon creeper.",
+    "category": "fragrances",
+    "price": 79.99,
+    "rating": 2.74,
+    "image": "https://cdn.dummyjson.com/product-images/fragrances/gucci-bloom-eau-de/thumbnail.webp"
+  },
+  {
+    "id": 31,
+    "title": "Annibale Colombo Bed",
+    "description": "Luxurious and elegant bed frame crafted with high-quality materials for a comfortable bedroom.",
+    "category": "furniture",
+    "price": 1899.99,
+    "rating": 4.77,
+    "image": "https://cdn.dummyjson.com/product-images/furniture/annibale-colombo-bed/thumbnail.webp"
+  },
+  {
+    "id": 32,
+    "title": "Annibale Colombo Sofa",
+    "description": "Sophisticated and comfortable sofa featuring exquisite design and premium upholstery.",
+    "category": "furniture",
+    "price": 2499.99,
+    "rating": 3.92,
+    "image": "https://cdn.dummyjson.com/product-images/furniture/annibale-colombo-sofa/thumbnail.webp"
+  },
+  {
+    "id": 33,
+    "title": "Bedside Table African Cherry",
+    "description": "Stylish and functional bedside table providing convenient storage space and an elegant look.",
+    "category": "furniture",
+    "price": 299.99,
+    "rating": 2.87,
+    "image": "https://cdn.dummyjson.com/product-images/furniture/bedside-table-african-cherry/thumbnail.webp"
+  },
+  {
+    "id": 34,
+    "title": "Knoll Saarinen Executive Conference Chair",
+    "description": "Modern and ergonomic chair perfect for an office or conference room.",
+    "category": "furniture",
+    "price": 499.99,
+    "rating": 4.88,
+    "image": "https://cdn.dummyjson.com/product-images/furniture/knoll-saarinen-executive-conference-chair/thumbnail.webp"
+  },
+  {
+    "id": 35,
+    "title": "Wooden Bathroom Sink With Mirror",
+    "description": "Stylish bathroom sink featuring a wooden countertop and matching mirror.",
+    "category": "furniture",
+    "price": 799.99,
+    "rating": 3.59,
+    "image": "https://cdn.dummyjson.com/product-images/furniture/wooden-bathroom-sink-with-mirror/thumbnail.webp"
+  },
+  {
+    "id": 36,
+    "title": "Apple",
+    "description": "Fresh and crisp apples, perfect for snacking or incorporating into various recipes.",
+    "category": "groceries",
+    "price": 1.99,
+    "rating": 4.19,
+    "image": "https://cdn.dummyjson.com/product-images/groceries/apple/thumbnail.webp"
+  },
+  {
+    "id": 37,
+    "title": "Beef Steak",
+    "description": "High-quality beef steak, great for grilling or cooking to your preferred level of doneness.",
+    "category": "groceries",
+    "price": 12.99,
+    "rating": 4.47,
+    "image": "https://cdn.dummyjson.com/product-images/groceries/beef-steak/thumbnail.webp"
+  },
+  {
+    "id": 38,
+    "title": "Cat Food",
+    "description": "Nutritious cat food formulated to meet the dietary needs of your feline friend.",
+    "category": "groceries",
+    "price": 8.99,
+    "rating": 3.13,
+    "image": "https://cdn.dummyjson.com/product-images/groceries/cat-food/thumbnail.webp"
+  },
+  {
+    "id": 39,
+    "title": "Chicken Meat",
+    "description": "Fresh and tender chicken meat, suitable for various culinary preparations.",
+    "category": "groceries",
+    "price": 9.99,
+    "rating": 3.19,
+    "image": "https://cdn.dummyjson.com/product-images/groceries/chicken-meat/thumbnail.webp"
+  },
+  {
+    "id": 40,
+    "title": "Cooking Oil",
+    "description": "Versatile cooking oil suitable for frying, sautéing and various culinary applications.",
+    "category": "groceries",
+    "price": 4.99,
+    "rating": 4.8,
+    "image": "https://cdn.dummyjson.com/product-images/groceries/cooking-oil/thumbnail.webp"
+  },
+  {
+    "id": 41,
+    "title": "Cucumber",
+    "description": "Crisp and hydrating cucumbers, ideal for salads, snacks or as a refreshing side.",
+    "category": "groceries",
+    "price": 1.49,
+    "rating": 4.07,
+    "image": "https://cdn.dummyjson.com/product-images/groceries/cucumber/thumbnail.webp"
+  },
+  {
+    "id": 42,
+    "title": "Dog Food",
+    "description": "Specially formulated dog food designed to provide essential nutrients for your canine companion.",
+    "category": "groceries",
+    "price": 10.99,
+    "rating": 4.55,
+    "image": "https://cdn.dummyjson.com/product-images/groceries/dog-food/thumbnail.webp"
+  },
+  {
+    "id": 43,
+    "title": "Eggs",
+    "description": "Fresh eggs, a versatile ingredient for baking, cooking or breakfast.",
+    "category": "groceries",
+    "price": 2.99,
+    "rating": 2.53,
+    "image": "https://cdn.dummyjson.com/product-images/groceries/eggs/thumbnail.webp"
+  },
+  {
+    "id": 44,
+    "title": "Fish Steak",
+    "description": "Quality fish steak, suitable for grilling, baking or pan-searing.",
+    "category": "groceries",
+    "price": 14.99,
+    "rating": 3.78,
+    "image": "https://cdn.dummyjson.com/product-images/groceries/fish-steak/thumbnail.webp"
+  },
+  {
+    "id": 45,
+    "title": "Green Bell Pepper",
+    "description": "Fresh and vibrant green bell pepper, perfect for adding color and flavor to your dishes.",
+    "category": "groceries",
+    "price": 1.29,
+    "rating": 3.25,
+    "image": "https://cdn.dummyjson.com/product-images/groceries/green-bell-pepper/thumbnail.webp"
+  },
+  {
+    "id": 46,
+    "title": "Green Chili Pepper",
+    "description": "Spicy green chili pepper, ideal for adding heat to your favorite recipes.",
+    "category": "groceries",
+    "price": 0.99,
+    "rating": 3.66,
+    "image": "https://cdn.dummyjson.com/product-images/groceries/green-chili-pepper/thumbnail.webp"
+  },
+  {
+    "id": 47,
+    "title": "Honey Jar",
+    "description": "Pure and natural honey in a convenient jar, perfect for sweetening beverages or drizzling over food.",
+    "category": "groceries",
+    "price": 6.99,
+    "rating": 3.97,
+    "image": "https://cdn.dummyjson.com/product-images/groceries/honey-jar/thumbnail.webp"
+  },
+  {
+    "id": 48,
+    "title": "Ice Cream",
+    "description": "Creamy and delicious ice cream, available in various flavors for a delightful treat.",
+    "category": "groceries",
+    "price": 5.49,
+    "rating": 3.39,
+    "image": "https://cdn.dummyjson.com/product-images/groceries/ice-cream/thumbnail.webp"
+  },
+  {
+    "id": 49,
+    "title": "Juice",
+    "description": "Refreshing fruit juice, packed with vitamins and great for staying hydrated.",
+    "category": "groceries",
+    "price": 3.99,
+    "rating": 3.94,
+    "image": "https://cdn.dummyjson.com/product-images/groceries/juice/thumbnail.webp"
+  },
+  {
+    "id": 50,
+    "title": "Kiwi",
+    "description": "Nutrient-rich kiwi, perfect for snacking or adding a tropical twist to your dishes.",
+    "category": "groceries",
+    "price": 2.49,
+    "rating": 4.93,
+    "image": "https://cdn.dummyjson.com/product-images/groceries/kiwi/thumbnail.webp"
+  }
+]
