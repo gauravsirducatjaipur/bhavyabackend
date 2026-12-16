@@ -98,7 +98,44 @@ const registerController = async (req, res) => {
     }
 };
 
-module.exports = { registerController };
+
+const loginController = async (req, res) => {
+    try {
+        const { username, password } = req.body;
+
+        // 1. Validate fields
+        if (!username || !password) {
+            return res.status(400).json({ success: false, message: "Username and password are required"});
+        }
+
+        // 2. Find user in MongoDB
+        const user = await User.findOne({ username: username.trim()}).select("+password");
+
+        if (!user) {
+            return res.status(401).json({ success: false, message: "Invalid username or password"});
+        }
+
+        // 3. Compare password
+        const isMatch = await bcrypt.compare( password, user.password);
+
+        if (!isMatch) {
+            return res.status(401).json({ success: false, message: "Invalid username or password"});
+        }
+
+        // 4. Remove password from response
+        const userData = user.toObject();
+        delete userData.password;
+
+        return res.status(200).json({ success: true, message: "Login successful", user: userData});
+    }
+    catch (error) {
+        console.log("Login Error:", error);
+        return res.status(500).json({ success: false, message: "Internal Server Error"});
+    }
+};
+
+
+module.exports = { registerController, loginController };
 
 
 
